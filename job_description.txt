@@ -1,0 +1,26 @@
+# Junior Machine Learning Engineer
+
+We are looking for a Junior Machine Learning Engineer with knowledge of Python, SQL, and Machine Learning.
+
+**Required Skills:**
+- Python programming
+- SQL
+- Pandas and NumPy
+- Scikit-learn
+- Machine Learning algorithms
+- Deep Learning fundamentals
+- TensorFlow
+
+**Responsibilities:**
+- Clean and preprocess datasets.
+- Develop and evaluate Machine Learning models.
+- Perform data analysis and feature engineering.
+- Work with classification and regression algorithms.
+- Collaborate with the development team.
+- Prepare reports and document project results.
+
+**Education:**
+Bachelor's or Master's degree in Computer Science, Information Technology, Data Science, or a related field.
+
+**Experience:**
+0–2 years of experience. Freshers with practical Machine Learning projects are welcome.
